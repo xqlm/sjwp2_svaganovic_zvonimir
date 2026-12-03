@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: auto;
+  padding: 0;
+}
+
+.container {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.boja {
+  width: 200px;
+  height: 200px;
+}
+
+p {
+  display: none;
+}
+
+button {
+  width: 150px;
+  height: 50px;
+  font-size: 1rem;
+}
