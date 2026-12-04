@@ -10,6 +10,7 @@ let timeout = null;
 
 btn.addEventListener("click", function () {
   gameState = "waiting";
+  pravokutnik.style.backgroundColor = "red";
   resultParagraf.style.display = "none";
   btn.disabled = true;
   let startsIn = Math.floor(Math.random() * 4 + 2);
@@ -33,7 +34,6 @@ document.addEventListener("mousedown", function () {
     let result = Math.round(endTime - startTime);
     resultParagraf.textContent = result + " ms";
   }
-  pravokutnik.style.backgroundColor = "red";
 
   resultParagraf.style.display = "inline-block";
   btn.disabled = false;
